@@ -6396,11 +6396,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\anupcjai\\Desktop\\Anup\\Task\\messageappbackend\\MessageApp\\MessageApp.csproj",
+      "projectUniqueName": "c:\\Users\\anupcjai\\Desktop\\Anup\\Task\\messageappbackend\\MessageApp\\MessageApp.csproj",
       "projectName": "MessageApp",
-      "projectPath": "C:\\Users\\anupcjai\\Desktop\\Anup\\Task\\messageappbackend\\MessageApp\\MessageApp.csproj",
+      "projectPath": "c:\\Users\\anupcjai\\Desktop\\Anup\\Task\\messageappbackend\\MessageApp\\MessageApp.csproj",
       "packagesPath": "C:\\Users\\anupcjai\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\anupcjai\\Desktop\\Anup\\Task\\messageappbackend\\MessageApp\\obj\\",
+      "outputPath": "c:\\Users\\anupcjai\\Desktop\\Anup\\Task\\messageappbackend\\MessageApp\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\anupcjai\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -6495,16 +6495,8 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.109/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.111/PortableRuntimeIdentifierGraph.json"
       }
     }
-  },
-  "logs": [
-    {
-      "code": "Undefined",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Problem reading the cache file C:\\Users\\mriteshp\\OneDrive - Capgemini\\Desktop\\BitBucket\\messageappbackend\\MessageApp\\obj\\project.nuget.cache : Invalid property identifier character: <. Path 'version', line 3, position 0."
-    }
-  ]
+  }
 }

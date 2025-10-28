@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MessageApp", "MessageApp.csproj", "{F946A60A-4F43-5AFB-3D4B-50FA85DC1CFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F946A60A-4F43-5AFB-3D4B-50FA85DC1CFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F946A60A-4F43-5AFB-3D4B-50FA85DC1CFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F946A60A-4F43-5AFB-3D4B-50FA85DC1CFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F946A60A-4F43-5AFB-3D4B-50FA85DC1CFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {36B99855-EC26-48E7-99A9-368E0864BD1C}
+	EndGlobalSection
+EndGlobal
