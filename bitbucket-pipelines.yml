@@ -19,7 +19,7 @@ pipelines:
             caches:
               - dotnetcore
             script:
-              - export SOLUTION_NAME=HelloProject
+              - export SOLUTION_NAME=messageapplicationbackend
               - export CONFIGURATION=Release
               - REPORTS_PATH=./test-reports/build_${BITBUCKET_BUILD_NUMBER}
               - dotnet restore ${SOLUTION_NAME}.sln
