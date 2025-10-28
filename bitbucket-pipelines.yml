@@ -9,7 +9,7 @@
 # To run your pipeline on a Windows machine, create a self-hosted Windows runner.
 # For instructions on setting up a Windows runner, see https://support.atlassian.com/bitbucket-cloud/docs/set-up-runners-for-windows/
 
-image: mcr.microsoft.com/dotnet/core/sdk:3.1
+image: mcr.microsoft.com/dotnet/core/sdk:9.0
 
 pipelines:
   default:
@@ -30,7 +30,7 @@ pipelines:
             caches:
               - dotnetcore
             script:
-              - export SOLUTION_NAME=HelloProject
+              - export SOLUTION_NAME=messageapplicationbackend
               - REPORTS_PATH=linter-reports
               - dotnet new tool-manifest
               - dotnet tool install JetBrains.ReSharper.GlobalTools
@@ -62,7 +62,7 @@ pipelines:
         name: Deploy to Production
         deployment: Production
         script:
-          - export SOLUTION_NAME=HelloProject
+          - export SOLUTION_NAME=messageapplicationbackend
           - export RELEASES_DIR="./releases"
           - export NUPKG_VERSION=1.0.${BITBUCKET_BUILD_NUMBER}
           # create nuget package
